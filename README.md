@@ -1,4 +1,5 @@
 # Inventory OS 📦
+INTERN ID:-CITS3485
 
 A lightweight, local-first **Inventory Control & Audit Logging** dashboard designed for warehouses, stores, and personal inventory management.
 
@@ -84,3 +85,73 @@ Ensure you have [Node.js](https://nodejs.org/) installed (version 18+ is recomme
   npm run preview
   ```
   Runs a local server to preview the built production bundle.
+
+---
+
+## 📁 Project Structure
+
+```
+inventory_management-system/
+├── src/
+│   ├── components/          # React UI components
+│   │   ├── CategoryManager.tsx       # Manage product categories
+│   │   ├── ProductForm.tsx           # Add/Edit products
+│   │   ├── ProductList.tsx           # Display product catalog
+│   │   ├── StatsCard.tsx             # Statistics display
+│   │   └── TransactionHistory.tsx    # Audit log view
+│   ├── context/
+│   │   └── InventoryContext.tsx      # Global state management
+│   ├── utils/
+│   │   └── cn.ts                     # Utility functions
+│   ├── types.ts                      # TypeScript type definitions
+│   ├── App.tsx                       # Main app component
+│   ├── main.tsx                      # App entry point
+│   └── index.css                     # Global styles
+├── index.html                        # HTML template
+├── package.json                      # Dependencies & scripts
+├── tsconfig.json                     # TypeScript config
+├── vite.config.ts                    # Vite configuration
+├── README.md                         # This file
+└── .gitignore                        # Git ignore rules
+```
+
+---
+
+## 🎯 How to Use
+
+1. **Create Categories**: Click "Add Category" to create custom categories with assigned colors
+2. **Add Products**: Click "Add Product" to create new inventory items with details (name, category, price, cost, SKU, location, min/max stock)
+3. **Manage Stock**: Use "Stock In" and "Stock Out" buttons to adjust inventory quantities
+4. **Monitor Low Stock**: Enable the "Low Stock" filter to quickly identify items below minimum thresholds
+5. **View Audit Log**: Check the Transaction History section to see all inventory movements with timestamps
+6. **Export Data**: Click "Export CSV" to download a spreadsheet of your current inventory
+7. **Reset Data**: Use the reset buttons to clear logs or restore demo data
+
+---
+
+## 🔧 Development Tips
+
+* **Hot Module Replacement (HMR)**: Vite provides fast refresh during development—changes will reflect instantly in the browser
+* **TypeScript Strict Mode**: Enabled for better type safety and IDE support
+* **Tailwind CSS Utilities**: Use Tailwind classes for responsive, mobile-first styling
+* **localStorage Persistence**: All data persists across browser sessions automatically
+
+---
+
+## 📝 Notes
+
+* Data is stored in browser's **localStorage** and is specific to each browser/domain
+* Clearing browser data will erase inventory records—consider exporting CSV backups regularly
+* No internet connection required after initial load—fully functional offline
+
+---
+
+## 🤝 Support
+
+For issues or feature requests, please refer to the project documentation or contact the development team.
+
+---
+
+## 📄 License
+
+This project is part of the CITS3485 course assignment.
